@@ -51,6 +51,9 @@ enum aws_s3_errors {
     AWS_ERROR_S3_REQUEST_TIMEOUT,
     AWS_ERROR_S3_BUFFER_ALLOCATION_FAILED,
     AWS_ERROR_S3_PART_SIZE_EXCEEDS_MEMORY_LIMIT,
+    AWS_ERROR_S3_RDMA_PLUGIN_LOAD_FAILED,
+    AWS_ERROR_S3_RDMA_PLUGIN_INIT_FAILED,
+    AWS_ERROR_S3_RDMA_INVALID_TOKEN,
 
     /* Dont insert anything past this line.
         Everything below is non-nefarious hacks to preserve backwards compat */
@@ -67,6 +70,7 @@ enum aws_s3_subject {
     AWS_LS_S3_REQUEST,
     AWS_LS_S3_META_REQUEST,
     AWS_LS_S3_ENDPOINT,
+    AWS_LS_S3_RDMA,
     AWS_LS_S3_LAST = AWS_LOG_SUBJECT_END_RANGE(AWS_C_S3_PACKAGE_ID)
 };
 
